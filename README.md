@@ -4,7 +4,8 @@
 
 **Accepted at NeurIPS 2026 Workshop on Responsible Use of Meta-Agents (Managing Agents that Manage Agents)**
 
-[![Paper](https://img.shields.io/badge/OpenReview-NeurIPS_2026_Workshop-8c1b13.svg)](https://openreview.net/forum?id=3mG5IpyQ2I)
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://openreview.net/pdf?id=3mG5IpyQ2I)
+[![OpenReview](https://img.shields.io/badge/OpenReview-NeurIPS_2026_Workshop-8c1b13.svg)](https://openreview.net/forum?id=3mG5IpyQ2I)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
@@ -246,7 +247,7 @@ work. See the paper's Limitations section for the full list.
   author    = {Mohanty, Rohit},
   booktitle = {NeurIPS 2026 Workshop on Responsible Use of Meta-Agents},
   year      = {2026},
-  url       = {https://openreview.net/forum?id=3mG5IpyQ2I}
+  url       = {https://openreview.net/pdf?id=3mG5IpyQ2I}
 }
 ```
 
