@@ -36,6 +36,9 @@ gpu = [
 ]
 dev = ["pytest>=8.0"]
 
+[project.urls]
+Paper = "https://openreview.net/forum?id=3mG5IpyQ2I"
+Repository = "https://github.com/r-mohanty/prompt-evolution-and-policy-gradients"
 
 [tool.setuptools.packages.find]
 include = ["reflectrl*"]

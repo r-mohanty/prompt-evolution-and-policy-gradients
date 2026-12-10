@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Composing Prompt Evolution with Policy Gradients in Compound AI Systems: Wording and Interface Effects"
+authors:
+  - family-names: "Mohanty"
+    given-names: "Rohit"
+license: MIT
+repository-code: "https://github.com/r-mohanty/prompt-evolution-and-policy-gradients"
+preferred-citation:
+  type: conference-paper
+  title: "Composing Prompt Evolution with Policy Gradients in Compound AI Systems: Wording and Interface Effects"
+  authors:
+    - family-names: "Mohanty"
+      given-names: "Rohit"
+  collection-title: "NeurIPS 2026 Workshop on Responsible Use of Meta-Agents"
+  year: 2026
+  url: "https://openreview.net/forum?id=3mG5IpyQ2I"
